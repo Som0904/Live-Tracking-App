@@ -37,7 +37,7 @@ This project is a real-time device tracking application that utilizes geolocatio
 2. Socket.io Integration: Socket.io is implemented for real-time communication. When a client connects, a unique socket ID is assigned.
 3. Geolocation Data Handling: The server listens for geolocation updates from connected clients. Upon receiving data, it broadcasts location updates to all clients in real time.
 4. Client Disconnection Management: If a client disconnects, the server removes the associated data and notifies other clients to delete the corresponding marker from the map.
-   
+
 ## Frontend
 
 1. Geolocation Retrieval: The browser’s Geolocation API continuously tracks the device’s position.
@@ -46,14 +46,8 @@ This project is a real-time device tracking application that utilizes geolocatio
 4. Map Rendering: An interactive map is generated using Leaflet.js, with markers representing device locations.
 5. Live Updates: As new location data is received, marker positions on the map update dynamically.
 6. Marker Management: The client-side logic efficiently handles creating, updating, and removing markers based on real-time server data.
-   
+
 ## Conclusion
 
->> By integrating Express.js, Socket.io, Geolocation API, and Leaflet.js, this Live Device Tracker delivers a seamless and efficient solution for monitoring multiple devices. It ensures instant location updates on an interactive map, making it ideal for real-time tracking applications.
->> 📍📍🌍🌍🗺️🗺️
-
-## Support
-
-📧 email- shreyansh.maholi@gmail.com
-
-🔗linkedin- https://www.linkedin.com/in/shreyansh-shukla-7a7166249/
+> > By integrating Express.js, Socket.io, Geolocation API, and Leaflet.js, this Live Device Tracker delivers a seamless and efficient solution for monitoring multiple devices. It ensures instant location updates on an interactive map, making it ideal for real-time tracking applications.
+> > 📍📍🌍🌍🗺️🗺️
